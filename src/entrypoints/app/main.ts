@@ -37,7 +37,7 @@ const state: State = {
 function h<K extends keyof HTMLElementTagNameMap>(
   tag: K,
   props: Record<string, unknown> = {},
-  ...kids: (Node | string | null | false)[]
+  ...kids: (Node | string | null | false | undefined)[]
 ): HTMLElementTagNameMap[K] {
   const el = document.createElement(tag);
   Object.assign(el, props);
