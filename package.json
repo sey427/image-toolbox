@@ -1,6 +1,6 @@
 {
   "name": "image-toolbox",
-  "version": "0.1.2",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -13,7 +13,8 @@
   "dependencies": {
     "fflate": "^0.8.2",
     "heic-to": "^1.1.0",
-    "pdf-lib": "^1.17.1"
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "4.10.38"
   },
   "devDependencies": {
     "typescript": "^5.6.0",
