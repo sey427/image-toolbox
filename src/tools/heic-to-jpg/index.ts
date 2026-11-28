@@ -7,7 +7,8 @@ export default defineTool({
   id: 'heic-to-jpg',
   name: 'HEIC → JPG 변환',
   description: 'iPhone 등의 HEIC/HEIF 사진을 JPG로 변환합니다.',
-  order: 20,
+  order: 50,
+  runLabel: '변환하기',
   accept: { exts: ['heic', 'heif'], mimes: ['image/heic', 'image/heif'] },
   options: [
     {

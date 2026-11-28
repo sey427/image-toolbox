@@ -12,14 +12,16 @@ export function downloadBlob(blob: Blob, name: string) {
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
 }
 
-function uniqueName(name: string, used: Set<string>) {
+/** "a.pdf" → "a (1).pdf" */
+export function withSuffix(name: string, n: number) {
+  const dot = name.lastIndexOf('.');
+  return dot > 0 ? `${name.slice(0, dot)} (${n})${name.slice(dot)}` : `${name} (${n})`;
+}
+
+export function uniqueName(name: string, used: Set<string>) {
   let candidate = name;
-  let n = 1;
-  while (used.has(candidate)) {
-    const dot = name.lastIndexOf('.');
-    candidate = dot > 0 ? `${name.slice(0, dot)} (${n})${name.slice(dot)}` : `${name} (${n})`;
-    n++;
-  }
+  let n = 0;
+  while (used.has(candidate)) candidate = withSuffix(name, ++n);
   used.add(candidate);
   return candidate;
 }

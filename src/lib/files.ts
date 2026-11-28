@@ -13,3 +13,13 @@ export const formatSize = (bytes: number) =>
 
 /** 긴 작업 사이에 UI가 그려질 틈을 준다 */
 export const yieldToUi = () => new Promise<void>((resolve) => setTimeout(resolve, 0));
+
+/** 사용자가 입력한 파일명을 안전한 이름으로 정리 (금지 문자 제거, 확장자 보장) */
+export function toFileName(raw: string, fallback: string, ext: string): string {
+  const cleaned = raw
+    .trim()
+    .replace(new RegExp(`\\.${ext}$`, 'i'), '')
+    .replace(/[\\/:*?"<>|]/g, '_')
+    .trim();
+  return `${cleaned || fallback}.${ext}`;
+}
