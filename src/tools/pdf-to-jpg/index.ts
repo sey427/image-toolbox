@@ -17,7 +17,7 @@ export default defineTool({
   id: 'pdf-to-jpg',
   name: 'PDF → JPG 변환',
   description: 'PDF의 각 페이지를 JPG 이미지로 추출합니다.',
-  order: 40,
+  order: 10,
   runLabel: '추출하기',
   accept: { exts: ['pdf'], mimes: ['application/pdf'] },
   options: [

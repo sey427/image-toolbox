@@ -6,7 +6,7 @@ export default defineTool({
   id: 'pdf-merge',
   name: 'PDF 병합',
   description: '여러 PDF를 목록 순서대로 하나로 합칩니다. 끌어서 순서를 바꿀 수 있어요.',
-  order: 30,
+  order: 20,
   ordered: true,
   runLabel: 'PDF 병합',
   accept: { exts: ['pdf'], mimes: ['application/pdf'] },

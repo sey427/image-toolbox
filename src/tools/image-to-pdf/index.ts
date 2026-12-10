@@ -54,7 +54,7 @@ export default defineTool({
   id: 'image-to-pdf',
   name: 'JPG → PDF 변환',
   description: 'JPG·PNG 이미지를 하나의 PDF로 합치거나 개별 PDF로 변환합니다. 미리보기에서 회전한 모양 그대로 저장돼요.',
-  order: 10,
+  order: 30,
   ordered: true,
   pagePreview: true,
   runLabel: 'PDF로 변환',
